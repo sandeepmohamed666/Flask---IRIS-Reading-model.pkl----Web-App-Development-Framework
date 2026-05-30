@@ -29,3 +29,6 @@ def result_page():
 
 if __name__ == "__main__":
     app.run(port=8000)
+
+# pip install flask
+# flask run --port 8000
